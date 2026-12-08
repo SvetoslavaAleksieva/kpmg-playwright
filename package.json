@@ -1,0 +1,22 @@
+{
+  "name": "kpmg-playwright",
+  "version": "1.0.0",
+  "description": "Playwright tests for the City Services Portal",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2"
+  }
+}
