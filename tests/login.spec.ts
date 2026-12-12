@@ -38,6 +38,7 @@ test.describe('Login Tests', () => {
     await emailInput.fill(userEmail);
     await passwordInput.fill(userPassword);
     await submitButton.click();
+    //await page.getByRole('button', { name: 'Login', exact: true }).click();
 
     await expect(page).toHaveURL('/dashboard');
     await expect(page.getByTestId('cs-all-requests-page').locator('h1')).toBeVisible();
